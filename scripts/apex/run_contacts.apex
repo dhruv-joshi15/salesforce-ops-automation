@@ -1,0 +1,1 @@
+ContactDataImporter.importContacts();

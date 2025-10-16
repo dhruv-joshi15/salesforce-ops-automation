@@ -1,0 +1,1 @@
+AccountDataImporter.importAccounts();
